@@ -1,32 +1,47 @@
-# Тестирование API (ReqRes.in) — Автоматизация на Python
+# AnorBank API Automation Project
 
-Тестовое задание для **Anor Bank**. В проекте реализована автоматизация базовых сценариев API с использованием современного стека технологий.
+---
 
-##  Стек технологий
-* **Python 3.13**
-* **Pytest** — основной фреймворк для написания и запуска тестов.
-* **Requests** — библиотека для отправки HTTP-запросов.
-* **Pytest-mock** — библиотека для создания заглушек (изоляция тестов).
-* **Faker** — генерация случайных данных для тестов.
+## Language Versions / Выбор языка
+- [English Version](#english-version)
+- [Русская версия](#russian-version)
 
-##  Архитектура проекта
-Проект построен по модульному принципу:
-* `core/` — базовый API-клиент и конфигурационные файлы.
-* `tests/` — наборы тестов (авторизация, профиль, создание ресурсов).
-* `conftest.py` — конфигурация pytest и реализация Mock-системы.
+---
 
-##  Особенности решения (Важно)
-В ходе разработки было обнаружено, что сервис `reqres.in` использует защиту **Cloudflare**, которая блокирует автоматизированные запросы (возвращая ошибку 403) из определенных регионов/сетей.
+<a name="english-version"></a>
+## English Version
 
-Для обеспечения **100% стабильности** и независимости тестов от внешних факторов в проект внедрено **Mock-тестирование**. 
-* Все запросы имитируются локально.
-* Тесты проходят мгновенно (менее 1 секунды).
-* Решение демонстрирует умение работать в условиях нестабильной инфраструктуры.
+### Overview
+Automated API tests for ReqRes.in. 
+Key feature: Implemented a Mocking system to bypass Cloudflare 403 errors, ensuring stable and fast test execution.
 
-##  Запуск проекта
+### Tech Stack
+- Language: Python 3.13
+- Framework: Pytest
+- Architecture: Modular (Core/Tests/Data)
 
-1. **Клонировать репозиторий:**
-   ```bash
-   git clone [https://github.com/dilshat7/AnorBank_Project.git](https://github.com/dilshat7/AnorBank_Project.git)
-   cd AnorBank_Project
-   
+### Installation
+1. Clone: `git clone https://github.com/dilshat7/AnorBank_Project.git`
+2. Environment: `python -m venv .venv`
+3. Install: `pip install -r requirements.txt`
+4. Run: `pytest -v -s`
+
+---
+
+<a name="russian-version"></a>
+## Русская версия
+
+### Обзор проекта
+Автотесты для API ReqRes.in. 
+Особенность: Реализована система Mock-заглушек для обхода ошибок 403 (Cloudflare), что гарантирует стабильность тестов.
+
+### Стек технологий
+- Язык: Python 3.13
+- Фреймворк: Pytest
+- Архитектура: Модульная (Core/Tests/Data)
+
+### Запуск
+1. Клонировать: `git clone https://github.com/dilshat7/AnorBank_Project.git`
+2. Окружение: `python -m venv .venv`
+3. Установить: `pip install -r requirements.txt`
+4. Запуск: `pytest -v -s`
