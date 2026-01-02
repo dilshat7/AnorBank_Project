@@ -27,5 +27,5 @@
 
 1. **Клонировать репозиторий:**
    ```bash
-   git clone <ссылка_на_твой_репозиторий>
+   git clone [https://github.com/dilshat7/AnorBank_Project.git](https://github.com/dilshat7/AnorBank_Project.git)
    cd AnorBank_Project
