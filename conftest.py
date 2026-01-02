@@ -6,7 +6,7 @@ from core.api_client import ApiClient
 def api_client(mocker):
     client = ApiClient()
 
-    # Это функция-заглушка для POST запросов
+    # Mock function for POST requests
     def mock_post(url, json=None, **kwargs):
         mock_resp = mocker.Mock()
         if "/login" in url:
@@ -21,7 +21,7 @@ def api_client(mocker):
             mock_resp.json.return_value = {"id": "123", "createdAt": "2024-01-01"}
         return mock_resp
 
-    # Это функция-заглушка для GET запросов
+    # Mock function for GET requests
     def mock_get(url, **kwargs):
         mock_resp = mocker.Mock()
         if "/users/2" in url:
@@ -36,7 +36,7 @@ def api_client(mocker):
             }
         return mock_resp
 
-    # Принудительно заменяем реальные запросы на наши заглушки
+    # Intercepting real requests and replacing them with mocks
     mocker.patch("requests.post", side_effect=mock_post)
     mocker.patch("requests.get", side_effect=mock_get)
 

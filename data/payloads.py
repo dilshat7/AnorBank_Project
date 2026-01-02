@@ -3,7 +3,7 @@ from faker import Faker
 fake = Faker()
 
 def get_user_payload():
-    """Генерация данных для профиля или резюме"""
+    """Data generation for profiles or resumes"""
     return {
         "name": fake.name(),
         "job": fake.job(),
